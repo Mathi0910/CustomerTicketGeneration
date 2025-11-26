@@ -1,0 +1,6 @@
+@CustomerTicketGeneration_HostAddress = http://localhost:5260
+
+GET {{CustomerTicketGeneration_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
