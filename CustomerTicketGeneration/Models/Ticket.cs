@@ -25,9 +25,9 @@ namespace CustomerTicketGeneration.Models
         [ForeignKey("CreatedById")]
         public ApplicationUser CreatedBy { get; set; }
 
-        public string AssignedToId { get; set; }
+        public string? AssignedToId { get; set; }
         [ForeignKey("AssignedToId")]
-        public ApplicationUser AssignedTo { get; set; }
+        public ApplicationUser? AssignedTo { get; set; }
 
         public DateTime CreatedDate { get; set; } = DateTime.UtcNow;
        

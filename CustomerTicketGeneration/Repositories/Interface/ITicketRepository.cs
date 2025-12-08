@@ -12,5 +12,8 @@ namespace CustomerTicketGeneration.Repositories
         Task<Ticket?> GetByIdAsync(int id);
         Task<bool> UpdateAsync(Ticket ticket);
         Task<bool> DeleteAsync(int id);
+        Task<IEnumerable<TicketListDto>> GetByUserAsync(string userId, string role);
+        Task<IEnumerable<TicketListDto>> GetAllOrderedAsync();
+
     }
 }

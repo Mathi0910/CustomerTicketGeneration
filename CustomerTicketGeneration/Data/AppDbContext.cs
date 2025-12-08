@@ -13,7 +13,9 @@ namespace CustomerTicketGeneration.Data
         public DbSet<Ticket> Tickets { get; set; }
         public DbSet<Comment> Comments { get; set; }
 
-        
+        public DbSet<TicketHistory> TicketHistories { get; set; }
+        public DbSet<Notification> Notifications { get; set; }
+
 
         protected override void OnModelCreating(ModelBuilder builder)
         {
